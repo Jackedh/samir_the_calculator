@@ -1,3 +1,7 @@
+![PyPI](https://img.shields.io/pypi/v/samir-the-calculator-np)
+![Python](https://img.shields.io/pypi/pyversions/samir-the-calculator-np)
+![License](https://img.shields.io/github/license/Jackedh/samir_the_calculator)
+
 # Samir's Calculator
 
 A fully functional calculator by Samir Neupane with history tracking.
