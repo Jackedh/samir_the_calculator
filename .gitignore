@@ -1,0 +1,19 @@
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# PyPI credentials
+.pypirc
+
+# IDE
+.vscode/
+.idea/
